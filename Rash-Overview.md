@@ -3,11 +3,11 @@
 2. [Rash Syntax and Semantics](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics)
     1. [Names](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics#names)
     2. [Naming Precedence](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics#naming-precedence)
-3. The `Environment`
-    1. Environmental Variables
-    2. .rashrc
-    3. Sourcing Script Files
-         1. sh Script Sourcing
+3. [The `Environment`](https://github.com/KellenWatt/rash/wiki/The-Environment)
+    1. [Environmental Variables](https://github.com/KellenWatt/rash/wiki/The-Environment#environmental-variables)
+    2. [.rashrc](https://github.com/KellenWatt/rash/wiki/The-Environment#rashrc)
+    3. [Sourcing Script Files](https://github.com/KellenWatt/rash/wiki/The-Environment#rashrc)
+         1. [sh Script Sourcing](https://github.com/KellenWatt/rash/wiki/The-Environment#rashrc)
 4. Features
     1. Filesystem Navigation
     2. Arbitrary Execution
