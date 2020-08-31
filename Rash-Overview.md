@@ -3,7 +3,6 @@
 2. Rash Syntax and Semantics
     1. Names
     2. Naming precedence
-    3. Invocation
 3. The `Environment`
     1. Environmental variables
          1. sh script sourcing
