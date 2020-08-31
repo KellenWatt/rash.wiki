@@ -1,0 +1,23 @@
+## Table of Contents
+1. [Why Rash?](https://github.com/KellenWatt/rash/wiki/Why-Rash%3F)
+2. [Rash Syntax and Semantics](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics)
+    1. [Names](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics#names)
+    2. [Naming Precedence](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics#naming-precedence)
+3. [The `Environment`](https://github.com/KellenWatt/rash/wiki/The-Environment)
+    1. [Environmental Variables](https://github.com/KellenWatt/rash/wiki/The-Environment#environmental-variables)
+    2. [.rashrc](https://github.com/KellenWatt/rash/wiki/The-Environment#rashrc)
+    3. [Sourcing Script Files](https://github.com/KellenWatt/rash/wiki/The-Environment#rashrc)
+         1. [sh Script Sourcing](https://github.com/KellenWatt/rash/wiki/The-Environment#rashrc)
+4. Features
+    1. Filesystem Navigation
+    2. Arbitrary Execution
+         1. Superuser Blocks
+         2. Non-standard Names
+    3. Aliasing
+         1. Non-aliasing Blocks
+         2. Block vs. Non-block
+    4. I/O Redirection
+         1. Block vs. Non-block
+    5. Job Control
+    6. Prompt Customization
+    7. Local Methods
