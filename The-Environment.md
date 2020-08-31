@@ -23,7 +23,7 @@ Like other shells, you can create a file that is run once per instance during sh
 Common snippets you can include `.rashrc` are:
 - including extension libraries
 - setting the shell type and prompt (currently only IRB)
-    - For IRB, this doesn't actually work anywhere else.
+    - For IRB, this doesn't strictly work anywhere else.
 - creating aliases
 - defining global functions (including pseudo-aliases for `cd` and `which`)
 
