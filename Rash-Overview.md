@@ -5,9 +5,9 @@
     2. [Naming Precedence](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics#naming-precedence)
 3. The `Environment`
     1. Environmental Variables
-         1. sh Script Sourcing
     2. .rashrc
     3. Sourcing Script Files
+         1. sh Script Sourcing
 4. Features
     1. Filesystem Navigation
     2. Arbitrary Execution
