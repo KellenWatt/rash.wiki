@@ -1,6 +1,5 @@
-# Rash Overview
-
 ## Table of Contents
+0. [Rash Overview](https://github.com/KellenWatt/rash/blob/master/README.md)
 1. [Why Rash?](https://github.com/KellenWatt/rash/wiki/Why-Rash%3F)
 2. [Rash Syntax and Semantics](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics)
     1. [Names](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics#names)
