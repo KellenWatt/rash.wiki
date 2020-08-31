@@ -1,8 +1,8 @@
 ## Table of Contents
 1. [Why Rash?](https://github.com/KellenWatt/rash/wiki/Why-Rash%3F)
-2. Rash Syntax and Semantics
-    1. Names
-    2. Naming precedence
+2. [Rash Syntax and Semantics](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics)
+    1. [Names](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics#names)
+    2. [Naming precedence](https://github.com/KellenWatt/rash/wiki/Rash-Syntax-and-Semantics#naming-precedence)
 3. The `Environment`
     1. Environmental variables
          1. sh script sourcing
