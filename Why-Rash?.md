@@ -5,3 +5,11 @@ Ruby is an incredibly powerful (albeit slow) language, and it's pretty good at d
 The goal of Rash is to attempt to cleanly eliminate this data-/file-langauge discrepancy, and do so exclusively within Ruby, without relying on outside resources for aid, all while remaining true to the spirits of both Ruby and shell scripting. Simply put, Rash code looks and works like both Ruby and a shell script, with no sh-family dependencies.
 
 If you're concerned about the speed of using Ruby as a shell, remember that a shell doesn't generally need to be quick. Its first job is most often delegating responsibility to executables which will almost certainly dominate the execution time.
+
+---
+
+If you're more wondering why I decided to call it "Rash", those reasons are twofold. 
+
+First, I wanted a short name that ended in "sh" to imply that it was a shell, and it had to start with "r" because of Ruby. That left my options at "rosh", "rish", "resh", "rush", and "rash". The first three just weren't options because they aren't punny enough for a programming name. That leaves "rush", and "rash". Unfortunately, "rush" is already a thing, which basically does this, but not the way I want it to, and it doesn't seem to have multi-line support. That said, it also hasn't been touched in 8 years (at the time of writing), so I don't feel bad about muscling in on that conceptual territory, I just can't take the name. That leaves "rash".
+
+Second, "rash" is an awful name for a piece of software. Naturally, I fell in love with it immediately. Also, the project was originally supposed to basically be Ruby, but with built-in support for Bash syntax and functions, so naming it Rash only made sense. That plan fell apart *very* quickly, but not quickly enough for me to not make a habit of calling it "Rash".
