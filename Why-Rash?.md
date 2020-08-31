@@ -8,7 +8,7 @@ If you're concerned about the speed of using Ruby as a shell, remember that a sh
 
 ---
 
-If you're more wondering why I decided to call it "Rash", those reasons are twofold. 
+If you're more wondering why I decided to call it "Rash" of all things, those reasons are twofold. 
 
 First, I wanted a short name that ended in "sh" to imply that it was a shell, and it had to start with "r" because of Ruby. That left my options at "rosh", "rish", "resh", "rush", and "rash". The first three just weren't options because they aren't punny enough for a programming name. That leaves "rush", and "rash". Unfortunately, "rush" is already a thing, which basically does this, but not the way I want it to, and it doesn't seem to have multi-line support. That said, it also hasn't been touched in 8 years (at the time of writing), so I don't feel bad about muscling in on that conceptual territory, I just can't take the name. That leaves "rash".
 
