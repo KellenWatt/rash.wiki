@@ -1,5 +1,5 @@
 ## Table of Contents
-1. Why Rash?
+1. [Why Rash?](https://github.com/KellenWatt/rash/wiki/Why-Rash%3F)
 2. Rash Syntax and Semantics
     1. Names
     2. Naming precedence
