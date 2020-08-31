@@ -1,4 +1,4 @@
-The `Environment` class is the heart and soul of Rash. Any actions that involve some sort of environmental change or require any kind of environmental information end up going through the `Environment` instance. A global instance is provided by the library, named `$env`.
+The `Environment` class is the heart and soul of Rash. Any actions that involve some sort of environmental change or requires any kind of environmental information end up going through the `Environment` instance. A global instance is provided by the library, named `$env`.
 
 ### Environmental Variables
 A classic part of a shell is the concept of the environmental variable. In Ruby, the normal way of doing this is using the `ENV` class, which behaves ostensibly like a Hash. In Rash, this is prettified slightly by allowing you to access an environmental variable through `$env`. This works by calling it like you would a getter method in any other class. The same for a setter. Take a look at the following example to see how it works.
