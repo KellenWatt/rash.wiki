@@ -1,4 +1,4 @@
-Rash offers a variety of features that aren't strictly found in base Ruby or Bash. Each class of feature will have its own article, linked below.   
+Rash offers a variety of features that aren't all strictly found in base Ruby or Bash. Each class of feature will have its own article, linked below.   
 1. Filesystem Navigation
 2. Arbitrary Execution
     1. Superuser Blocks
