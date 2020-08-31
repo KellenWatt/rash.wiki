@@ -11,7 +11,7 @@
          1. [sh Script Sourcing](https://github.com/KellenWatt/rash/wiki/The-Environment#rashrc)
 4. [Features](https://github.com/KellenWatt/rash/wiki/Features)
     1. [Filesystem Navigation](https://github.com/KellenWatt/rash/wiki/Filesystem-Navigation)
-    2. Arbitrary Execution
+    2. [Arbitrary Execution](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution)
          1. Superuser Blocks
          2. Non-standard Names
     3. Aliasing
