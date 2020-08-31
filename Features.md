@@ -1,5 +1,5 @@
 Rash offers a variety of features that aren't all strictly found in base Ruby or Bash. Each class of feature will have its own article, linked below.   
-1. Filesystem Navigation
+1. [Filesystem Navigation](https://github.com/KellenWatt/rash/wiki/Filesystem-Navigation)
 2. Arbitrary Execution
     1. Superuser Blocks
     2. Non-standard Names
