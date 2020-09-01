@@ -15,10 +15,10 @@
         1. [Non-standard Names](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution#non-standard-names)
         2. [Superuser Blocks](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution#superuser-blocks)
     3. [Aliasing](https://github.com/KellenWatt/rash/wiki/Aliasing)
-         1. [Alias Creation](https://github.com/KellenWatt/rash/wiki/Aliasing#alias-creation)
-         2. [Non-aliasing Methods](https://github.com/KellenWatt/rash/wiki/Aliasing#non-aliasing-methods)
+        1. [Alias Creation](https://github.com/KellenWatt/rash/wiki/Aliasing#alias-creation)
+        2. [Non-aliasing Methods](https://github.com/KellenWatt/rash/wiki/Aliasing#non-aliasing-methods)
     4. I/O Redirection
-         1. Block vs. Non-block Forms
+        1. Block vs. Non-block Forms
     5. Job Control
     6. Prompt Customization
     7. Local Methods
