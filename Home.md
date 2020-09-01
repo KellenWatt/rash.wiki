@@ -20,5 +20,6 @@
     4. [I/O Redirection](https://github.com/KellenWatt/rash/wiki/IO-Redirection)
         1. [Block vs. Non-block Forms](https://github.com/KellenWatt/rash/wiki/IO-Redirection#block-vs-non-block-forms)
     5. [Job Control](https://github.com/KellenWatt/rash/wiki/Job-Control)
-    6. Prompt Customization
+    6. [Prompt Customization](https://github.com/KellenWatt/rash/wiki/Prompt-Customization)
+        1. [IRB](https://github.com/KellenWatt/rash/wiki/Prompt-Customization#irb)
     7. Local Methods
