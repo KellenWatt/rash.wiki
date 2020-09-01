@@ -11,4 +11,8 @@ Rash offers a variety of features that aren't all strictly found in base Ruby or
 5. [Job Control](https://github.com/KellenWatt/rash/wiki/Job-Control)
 6. [Prompt Customization](https://github.com/KellenWatt/rash/wiki/Prompt-Customization/)
     1. [IRB](https://github.com/KellenWatt/rash/wiki/Prompt-Customization/#irb)
-7. Local Methods
+7. [Local Methods](https://github.com/KellenWatt/rash/wiki/Local-Methods)
+    1. [Explanation & Rationale](https://github.com/KellenWatt/rash/wiki/Local-Methods#explanation--rationale)
+    2. [In Rash](https://github.com/KellenWatt/rash/wiki/Local-Methods#in-rash)
+        1. [Managing Local Methods](https://github.com/KellenWatt/rash/wiki/Local-Methods#managing-local-methods)
+        2. [`.rashrc.local`](https://github.com/KellenWatt/rash/wiki/Local-Methods#rashrclocal)
