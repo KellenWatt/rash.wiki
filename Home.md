@@ -22,4 +22,4 @@
     5. [Job Control](https://github.com/KellenWatt/rash/wiki/Job-Control)
     6. [Prompt Customization](https://github.com/KellenWatt/rash/wiki/Prompt-Customization)
         1. [IRB](https://github.com/KellenWatt/rash/wiki/Prompt-Customization#irb)
-    7. Local Methods
+    7. [Local Methods](https://github.com/KellenWatt/rash/wiki/Local-Methods)
