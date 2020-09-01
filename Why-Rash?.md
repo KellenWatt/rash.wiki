@@ -6,6 +6,8 @@ The goal of Rash is to attempt to cleanly eliminate this data-/file-langauge dis
 
 If you're concerned about the speed of using Ruby as a shell, remember that a shell doesn't generally need to be quick. Its first job is most often delegating responsibility to executables which will almost certainly dominate the execution time.
 
+Something you'll notice about Rash is that it tends to be significantly more verbose than other shells. This decision was made primarily because most "modern" shells were designed when computers had far less power and space than they do now. This isn't an excuse to write inefficient or bulky code, but sacrificing ease-of-reading/writing to save a few bytes or clock cycles is silly. Hence the code taking up a little more space, but hopefully reading much easier than esoteric combinations of non-alphanumeric symbols.
+
 ---
 
 If you're more wondering why I decided to call it "Rash" of all things, those reasons are twofold. 
