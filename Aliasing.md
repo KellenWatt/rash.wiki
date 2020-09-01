@@ -24,7 +24,7 @@ You can clear an alias by calling `Environment#clear_alias`, giving it the alias
 You can test if an alias exists by calling `Environment#alias?`, giving it the alias name. 
 
 
-### Non-aliasing Blocks
+### Non-aliasing Methods
 Sometimes, it's useful to to disable aliasing in order to directly access executables. To this end, you can use the `Environment# without_aliasing` function. If you provide it with a block, every name inside that would resolve to an alias will resolve to an executable command. If you don't provide a block, then the global environment will be affected, and aliasing will be ignored until re-enabled by `Environment#with_aliasing`.
 
 `Environment#with_aliasing` works the same as `#without_aliasing`, but exactly opposite. If aliasing is globally disabled, it will enable it, either temporarily if given a block, or globally otherwise. 
