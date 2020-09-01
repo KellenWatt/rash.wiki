@@ -12,8 +12,8 @@
 4. [Features](https://github.com/KellenWatt/rash/wiki/Features)
     1. [Filesystem Navigation](https://github.com/KellenWatt/rash/wiki/Filesystem-Navigation)
     2. [Arbitrary Execution](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution)
-         1. Superuser Blocks
-         2. Non-standard Names
+        1. [Non-standard Names](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution#non-standard-names)
+        2. [Superuser Blocks](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution#superuser-blocks)
     3. Aliasing
          1. Non-aliasing Blocks
          2. Block vs. Non-block
