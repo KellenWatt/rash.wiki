@@ -3,10 +3,9 @@ Rash offers a variety of features that aren't all strictly found in base Ruby or
 2. [Arbitrary Execution](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution)
     1. [Non-standard Names](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution#non-standard-names)
     2. [Superuser Blocks](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution#superuser-blocks)
-3. Aliasing
-    1. Alias Creation
-    2. Non-aliasing Blocks
-    3. Block vs. Non-block
+3. [Aliasing](https://github.com/KellenWatt/rash/wiki/Aliasing)
+    1. [Alias Creation](https://github.com/KellenWatt/rash/wiki/Aliasing#alias-creation)
+    2. [Non-aliasing Methods](https://github.com/KellenWatt/rash/wiki/Aliasing#non-aliasing-methods)
 4. I/O Redirection
     1. Block vs. Non-block
 5. Job Control
