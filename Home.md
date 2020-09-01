@@ -17,8 +17,8 @@
     3. [Aliasing](https://github.com/KellenWatt/rash/wiki/Aliasing)
         1. [Alias Creation](https://github.com/KellenWatt/rash/wiki/Aliasing#alias-creation)
         2. [Non-aliasing Methods](https://github.com/KellenWatt/rash/wiki/Aliasing#non-aliasing-methods)
-    4. I/O Redirection
-        1. Block vs. Non-block Forms
+    4. [I/O Redirection](https://github.com/KellenWatt/rash/wiki/IO-Redirection)
+        1. [Block vs. Non-block Forms](https://github.com/KellenWatt/rash/wiki/IO-Redirection)
     5. Job Control
     6. Prompt Customization
     7. Local Methods
