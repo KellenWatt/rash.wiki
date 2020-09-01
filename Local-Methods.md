@@ -1,6 +1,6 @@
 Local methods are a concept that is, to my knowledge, unique to Rash (and my other project, [`cd++`](https://github.com/KellenWatt/cdplusplus)). The basic idea is that they are methods that functionally only exist within a certain directory and are otherwise "impossible" to access.
 
-### Deeper Explanation & Rationale
+### Explanation & Rationale
 In programming, a common concept is "encapsulation", or hiding data and functions from the rest of the world. This is the idea behind local methods. You can think of a directory as a struct or class that has its own unique properties, primarily its name and location. If this is the case, then it would make sense to be able to define methods for this "Directory" class, ones that are only accessible within the context of the that directory. This is the primary motivation behind local methods.
 
 Most of the time, executables and shell functions have to have some sort of specific name because otherwise they run the risk of overriding or being overridden by another name on the system. And even if there isn't a naming collision, if the name isn't specific enough, then it could be anything. There are no common tools called `get`, `submit` or `build` because they could mean anything, and there's no context for them. Usually these types of commands have some sort of context by way of being arguments for an executable, like `go get`, [`exercism submit`](https://exercism.io/), or `gem build`. 
