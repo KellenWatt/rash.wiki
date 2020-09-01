@@ -1,8 +1,8 @@
 Rash offers a variety of features that aren't all strictly found in base Ruby or Bash. Each class of feature will have its own article, linked below.   
 1. [Filesystem Navigation](https://github.com/KellenWatt/rash/wiki/Filesystem-Navigation)
 2. [Arbitrary Execution](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution)
-    1. Non-standard Names
-    2. Superuser Blocks
+    1. [Non-standard Names](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution#non-standard-names)
+    2. [Superuser Blocks](https://github.com/KellenWatt/rash/wiki/Arbitrary-Execution#superuser-blocks)
 3. Aliasing
     1. Non-aliasing Blocks
     2. Block vs. Non-block
