@@ -19,11 +19,13 @@
         2. [Non-aliasing Methods](https://github.com/KellenWatt/rash/wiki/Aliasing#non-aliasing-methods)
     4. [I/O Redirection](https://github.com/KellenWatt/rash/wiki/IO-Redirection)
         1. [Block vs. Non-block Forms](https://github.com/KellenWatt/rash/wiki/IO-Redirection#block-vs-non-block-forms)
-    5. [Job Control](https://github.com/KellenWatt/rash/wiki/Job-Control)
-    6. [Resource Limiting](https://github.com/KellenWatt/rash/wiki/Resource-Limiting)
-    7. [Prompt Customization](https://github.com/KellenWatt/rash/wiki/Prompt-Customization)
+    5. Pipelining
+        1. Using Ruby Code
+    6. [Job Control](https://github.com/KellenWatt/rash/wiki/Job-Control)
+    7. [Resource Limiting](https://github.com/KellenWatt/rash/wiki/Resource-Limiting)
+    8. [Prompt Customization](https://github.com/KellenWatt/rash/wiki/Prompt-Customization)
         1. [IRB](https://github.com/KellenWatt/rash/wiki/Prompt-Customization#irb)
-    8. [Local Methods](https://github.com/KellenWatt/rash/wiki/Local-Methods)
+    9. [Local Methods](https://github.com/KellenWatt/rash/wiki/Local-Methods)
         1. [Explanation & Rationale](https://github.com/KellenWatt/rash/wiki/Local-Methods#explanation--rationale)
         2. [In Rash](https://github.com/KellenWatt/rash/wiki/Local-Methods#in-rash)
             1. [Managing Local Methods](https://github.com/KellenWatt/rash/wiki/Local-Methods#managing-local-methods)
