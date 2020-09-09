@@ -19,8 +19,10 @@
         2. [Non-aliasing Methods](https://github.com/KellenWatt/rash/wiki/Aliasing#non-aliasing-methods)
     4. [I/O Redirection](https://github.com/KellenWatt/rash/wiki/IO-Redirection)
         1. [Block vs. Non-block Forms](https://github.com/KellenWatt/rash/wiki/IO-Redirection#block-vs-non-block-forms)
-    5. Pipelining
-        1. Using Ruby Code
+    5. [Pipelining](https://github.com/KellenWatt/rash/wiki/Pipelining)
+        1. [Using Ruby Code](https://github.com/KellenWatt/rash/wiki/Pipelining#using-ruby-code)
+        2. [Changing Input and Output](https://github.com/KellenWatt/rash/wiki/Pipelining#changing-input-and-output)
+        3. [`$stderr` in a Pipeline](https://github.com/KellenWatt/rash/wiki/Pipelining#stderr-in-a-pipeline)
     6. [Job Control](https://github.com/KellenWatt/rash/wiki/Job-Control)
     7. [Resource Limiting](https://github.com/KellenWatt/rash/wiki/Resource-Limiting)
     8. [Prompt Customization](https://github.com/KellenWatt/rash/wiki/Prompt-Customization)
