@@ -53,5 +53,5 @@ This will now output "10", as expected. By wrapping the Ruby code in a pipelined
 ### Changing Input and Output
 Sometimes, it's useful to start a pipeline with some other input than STDIN, or to print to something other than STDOUT. This can be achieved by wrapping the pipeline block in a [redirection block](https://github.com/KellenWatt/rash/wiki/IO-Redirection), or otherwise redirecting the input/output beforehand. It's really that simple. Make sure you do this on the outside of the pipeline block, as wrapping a redirection block in a pipeline block is undefined behaviour. Most likely, it would only impact non-subshelled Ruby methods, but nothing in the pipeline, which is likely not the intention. 
 
-### `$stderr`
+### `$stderr` in a Pipeline
 Something that hasn't been talked about in all this is what happens with `$stderr`. This is mostly because it's largely unaffected by pipelining. The one case where it is affected though is if `$stderr` points to the same stream as `$stdout` when the pipeline starts. In this case, the standard error output of a piped command is redirected along the pipeline with standard output.
