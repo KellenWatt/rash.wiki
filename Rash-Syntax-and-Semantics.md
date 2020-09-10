@@ -8,7 +8,7 @@ Names are a catch-all term for what you use to call executables, functions, and 
 In certain situations, namely for aliases and executables, names can potentially contain any character. In order to use these names, they have to be specially sanitized using the `cmd` function, passing a string or symbol as the first argument. Otherwise, it works the same as calling the function with that name, if it were valid.
 
 ### Naming Precedence
-When resolving a name not associated with an object or class, the following precedence is observed, in order.
+When resolving a name not scoped by an object or class, the following precedence is observed, in order.
 
 1. Ruby-defined names, including keywords and previously-defined functions.
 2. Local methods, if they are enabled.
