@@ -24,6 +24,7 @@
         1. [Using Ruby Code](https://github.com/KellenWatt/rash/wiki/Pipelining#using-ruby-code)
         2. [Changing Input and Output](https://github.com/KellenWatt/rash/wiki/Pipelining#changing-input-and-output)
         3. [`$stderr` in a Pipeline](https://github.com/KellenWatt/rash/wiki/Pipelining#stderr-in-a-pipeline)
+        4. [Interacting With `capture`](https://github.com/KellenWatt/rash/wiki/Pipelining#interacting-with-capture)
     6. [Job Control](https://github.com/KellenWatt/rash/wiki/Job-Control)
     7. [Resource Limiting](https://github.com/KellenWatt/rash/wiki/Resource-Limiting)
     8. [Prompt Customization](https://github.com/KellenWatt/rash/wiki/Prompt-Customization)
