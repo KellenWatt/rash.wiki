@@ -21,7 +21,7 @@ git :add, "file.txt"
 ```
 
 ### Non-standard Names
-Non-standard names are those that are not valid Ruby identifiers. Most often these are names with dashes ("-") in them, as this is a common idiom for concatenating words on *nix systems, but this applies to any category of symbol, including whitespace. To call non-standard names, use the `cmd` command, passing the name as either a `String` or `Symbol`. 
+Non-standard names are those that are not valid Ruby identifiers. Most often these are names with dashes ("-") in them, as this is a common idiom for concatenating words on *nix systems, but this applies to any category of character, including whitespace. To call non-standard names, use the `cmd` command, passing the name as either a `String` or `Symbol`. 
 
 Note that this works for any kind of name you can specify, but since you have control over the names of methods, local methods (if using), and aliases, it's encouraged that you only use `cmd` for executables. Instead, for anything else, give them Ruby-standard identifier names. This just makes everybody's lives easier.
 
