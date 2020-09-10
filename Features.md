@@ -8,6 +8,7 @@ Rash offers a variety of features that aren't all strictly found in base Ruby or
     2. [Non-aliasing Methods](https://github.com/KellenWatt/rash/wiki/Aliasing#non-aliasing-methods)
 4. [I/O Redirection](https://github.com/KellenWatt/rash/wiki/IO-Redirection)
     1. [Block vs. Non-block](https://github.com/KellenWatt/rash/wiki/IO-Redirection#block-vs-non-block-forms)
+    2. [Output Capturing](https://github.com/KellenWatt/rash/wiki/IO-Redirection#output-capturing)
 5. [Pipelining](https://github.com/KellenWatt/rash/wiki/Pipelining)
     1. [Using Ruby Code](https://github.com/KellenWatt/rash/wiki/Pipelining#using-ruby-code)
     2. [Changing Input and Output](https://github.com/KellenWatt/rash/wiki/Pipelining#changing-input-and-output)
