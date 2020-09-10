@@ -26,7 +26,7 @@ Non-standard names are those that are not valid Ruby identifiers. Most often the
 Note that this works for any kind of name you can specify, but since you have control over the names of methods, local methods (if using), and aliases, it's encouraged that you only use `cmd` for executables. Instead, for anything else, give them Ruby-standard identifier names. This just makes everybody's lives easier.
 
 ### Superuser Blocks
-Sometimes, you want to execute multiple statements as a privileged user (i.e. use `sudo` for multiple commands). Instead of writing `sudo` multiple times, you can instead use the `as_superuser` function, which prepends `sudo` to all commands run inside the block. Since it just prepends `sudo`, no abnormal permissions are granted, and it behaves as such. If one command fails or permission is denied, the next command is run, however correct.
+Sometimes, you want to execute multiple statements as a privileged user (i.e. use `sudo` for multiple commands). Instead of writing `sudo` multiple times, you can instead use the `as_superuser` function, which, when given a block, prepends `sudo` to all commands run inside that block. Since it just prepends `sudo`, no abnormal permissions are granted, and it behaves as such. If one command fails or permission is denied, the next command is run, however correct.
 
 Currently, this feature is hacky at best, so relying on specific behaviour from it is unreliable at best.
 
