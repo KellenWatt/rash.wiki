@@ -4,10 +4,6 @@ Bash and related shells achieve pipelining by using the `|` syntactical construc
 
 Pipelining can be done in Rash by calling the `in_pipeline` method, which only takes a block and gives it no arguments. Within this block, all system commands are put into a pipeline, getting input from the previous command and and outputting to the next command. The initial command takes its input from `$stdin`, whatever that might be. The final command is printed to `$stdout`, whatever that is, when the command finishes. At present, output will only be gathered when the command finishes, so long-running or continuously-printing commands should not be used to terminate pipelines if the live output matters. This is a limitation of the current implementation of Rash, and can't be readily fixed.
 
----
-Currently there is a bug in pipelining that causes infinite commands to freeze up execution.
----
-
 Note that commands are evaluated in order of processing. Generally, this implies line-by-line pipelining, but in cases where the return value of `system` is used, the commands are evaluated in Ruby-standard order. That is, arguments to functions are evaluated, then the function is evaluated. This situation will rarely be useful, if ever, but it's important to be aware of the distinction. Pipelined commands always evaluate to `nil`, since they are launched asynchronously.
 
 As a minor aside, you can check if the environment is currently implicitly pipelining by calling `Environment#pipelined?`. This would most often be useful for passing a proc that was previously constructed and may or may not be pipelined. You could use `Environment#pipelined?` to selectively execute code based on whether or not the environment is pipelining. 
