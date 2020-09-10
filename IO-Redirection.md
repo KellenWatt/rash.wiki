@@ -50,7 +50,7 @@ capture :echo, "hello", " ", "world"  #=> "hello world\n"
 ```
 
 #### Capturing From a Block
-`capture` has an alternative form that takes a block, and returns the output captured from that block. The block itself can contain any code; just the output to STDOUT will be captured. This can be useful, for instance, for capturing the output of a [`pipeline`](https://github.com/KellenWatt/rash/wiki/Pipelining). Capturing from a block looks like this:
+`capture` has an alternative form that takes a block, and returns the output captured from that block. The block itself can contain any code; just the output to STDOUT will be captured. This can be useful, for instance, for capturing the output of a [pipeline](https://github.com/KellenWatt/rash/wiki/Pipelining). Capturing from a block looks like this:
 ```ruby
 capture {puts 4}                      #=> "4\n"
 capture {puts [1,2,3,4,5]}            #=> "1\n2\n3\n4\n5\n"
