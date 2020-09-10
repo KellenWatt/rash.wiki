@@ -31,3 +31,34 @@ The third method redirects all output streams to whatever value is provided. All
 Something not mentioned before now is that all of these methods can optionally take a block. If a block is provided, then the streams are redirected for the lifetime of that block, with any files and non-standard streams being closed after the block is terminated. This is a good for when you only want to temporarily redirect a stream, as is often the case. This is the recommended way to use redirection functions, since it minimizes the side effects on the surrounding scope and automatically handles stream changes.
 
 When a block isn't provided, each method redirects its respective stream as specified on a global level. This redirection lasts until the stream is redirected again, either when it is reset using the "reset" family of methods in `Environment` or by calling the respective stream's redirection function without any arguments. The former method is highly encouraged, as the intention is significantly clearer.
+
+### Output Capturing
+Capturing refers to redirecting the output of a command to a variable. This isn't strictly a true redirection, but it is moving the output to someplace other than STDOUT. You can capture the output of a command, or group of commands using the `capture` method. This can be used in two ways:
+1. to capture the output of a single command.
+2. to capture the output of a block, which can contain arbitrary Rash code.
+
+Note that `capture` supports both modes in one function, but they are mutually exclusive. Block capture has higher priority, so if a block is given, `capture` will ignore its arguments. If no block is given, the single command will be executed. 
+
+In either case, the return value of `capture` is a string containing the output.
+
+#### Capturing Single Commands
+For a single command, `capture` looks a lot like `run`. You provide the command's name, which can be an alias in this case, and then any arguments to the command, following the same rules as normal. This invokes the command with the arguments, and captures the standard output stream. This form looks like this:
+```ruby
+capture :echo, 4                      #=> "4\n"
+capture :dc, "4 3 * p"                #=> "12\n"
+capture :echo, "hello", " ", "world"  #=> "hello world\n"
+```
+
+#### Capturing From a Block
+`capture` has an alternative form that takes a block, and returns the output captured from that block. The block itself can contain any code; just the output to STDOUT will be captured. This can be useful, for instance, for capturing the output of a [`pipeline`](https://github.com/KellenWatt/rash/wiki/Pipelining). Capturing from a block looks like this:
+```ruby
+capture {puts 4}                      #=> "4\n"
+capture {puts [1,2,3,4,5]}            #=> "1\n2\n3\n4\n5\n"
+capture do                            #=> "0\n2\n4\n6\n8\n"
+  10.times do |i|
+    echo i if i.even?
+  end
+end           
+```
+
+These examples are simple and contrived, with much better ways to do them in pure Ruby, but they are designed to illustrate that you can put any Rash-valid code inside of the capture block and it will capture the printed output.
