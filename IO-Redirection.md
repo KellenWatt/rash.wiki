@@ -42,7 +42,7 @@ Note that `capture` supports both modes in one function, but they are mutually e
 In either case, the return value of `capture` is a string containing the output.
 
 #### Capturing Single Commands
-For a single command, `capture` looks a lot like `run`. You provide the command's name, which can be an alias in this case, and then any arguments to the command, following the same rules as normal. This invokes the command with the arguments, and captures the standard output stream. This form looks like this:
+For a single command, `capture` looks a lot like `cmd`. You provide the command's name, which can be an alias in this case, and then any arguments to the command, following the same rules as normal. This invokes the command with the arguments, and captures the standard output stream. This form looks like this:
 ```ruby
 capture "echo", 4                     #=> "4\n"
 capture :dc, "4 3 * p"                #=> "12\n"
