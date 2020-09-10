@@ -11,6 +11,6 @@ In certain situations, namely for aliases and executables, names can potentially
 When resolving a name not scoped by an object or class, the following precedence is observed, in order.
 
 1. Ruby-defined names, including keywords and previously-defined functions.
-2. Local methods, if they are enabled.
+2. [Local methods](https://github.com/KellenWatt/rash/wiki/Local-Methods), if they are enabled.
 3. Aliases defined with `Environment`.
 4. Executable files in `$PATH`.
