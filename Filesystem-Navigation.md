@@ -8,3 +8,5 @@ Of note is that this filesystem navigation does play a part in local methods but
 Rash has a feature known as the directory stack, which acts as a selective history of which directories have been visited. Specifically, those directories are the ones visited using `pushd`. To go back to the most recent directory pushed, you call `popd`. To see what the current directory stack is, you can call `Environment#dirs`, which gives you the directory stack as an array.
 
 Note that this is implemented using `Environment#chdir`, so it's compatible with extensions that modify that function.
+
+As an interesting note, the array that `Environment#dirs` returns is not a duplicate, meaning it's possible to directly manipulate the directory stack outside of the provided functions. This isn't generally encouraged, but it could theoretically be useful.
