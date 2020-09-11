@@ -1,4 +1,4 @@
-Job control is the concept of controlling processes beyond the main Rash session. As of writing (version 0.1.3), job control in Rash is minimal, facilitating job creation and trivial monitoring, and leaving the rest to the [`Process` module](https://ruby-doc.org/core-2.7.1/Process.html).
+Job control is the concept of controlling processes beyond the main Rash session. Job control in Rash is minimal, facilitating job creation and trivial monitoring, and leaving the rest to the [`Process` module](https://ruby-doc.org/core-2.7.1/Process.html).
 
 Rash offers two forms of job control, launching and monitoring. To launch a process, use `#as_background`, which forks the current process and runs whatever code is in the block you provide, whether native Ruby code or Rash name resolutions. Note that, unlike some other Rash methods, providing a block as not optional. This is mostly because having a non-block form can only lead to irresponsible code and unnecessarily complicated logistics. `as_background` returns the PID of the launched process, which you can then use in whatever way(s) necessary. 
 
