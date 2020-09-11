@@ -50,6 +50,11 @@ end
 ```
 This will now output "10", as expected. By wrapping the Ruby code in a pipelined subshell, it can interact with the adjacent commands in the pipeline, without having to explicitly write a separate function or external script. This can be useful for pre- or post-processing data or for injecting some kind of logging into pipeline, as a few examples.
 
+### Synchronous Pipelining
+Sometimes it's necessary to limit the number of processes in a shell. In cases like this, running a pipeline synchronously can be beneficial. To run a pipeline synchronously, all you need to do is give `in_pipeline` the keyword argument `async` and make it falsey. The rest is handled automatically. 
+
+An important thing to remember with synchronous pipelining is that since the pipeline commands are run individually and in order, instead of all at once, infinite commands or pipe command blocks will cause the program to run and hang forever. This is because of the pipeline's synchronous nature, and is unavoidable.
+
 ### Changing Input and Output
 Sometimes, it's useful to start a pipeline with some other input than STDIN, or to print to something other than STDOUT. This can be achieved by wrapping the pipeline block in a [redirection block](https://github.com/KellenWatt/rash/wiki/IO-Redirection), or otherwise redirecting the input/output beforehand. It's really that simple. Make sure you do this on the outside of the pipeline block, as wrapping a redirection block in a pipeline block is undefined behaviour. Most likely, it would only impact non-subshelled Ruby methods, but nothing in the pipeline, which is probably not what you want. 
 
