@@ -20,10 +20,10 @@ The value provided to each of the prompt functions can be a value that responds 
 
 The default values are as follows:
 ```ruby
-$env.standard_prompt = "rash $"
-$env.indent_prompt = "rash%i>"
-$env.string_prompt = "rash%l>"
-$env.continued_prompt = "rash >"
+$env.standard_prompt     = "rash $"
+$env.indent_prompt       = "rash%i>"
+$env.string_prompt       = "rash%l>"
+$env.continued_prompt    = "rash >"
 $env.return_value_header = "%s\n"
 ```
 
