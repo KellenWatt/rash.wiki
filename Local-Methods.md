@@ -23,5 +23,8 @@ To check if a local method exists in the current working directory, you can call
 
 Calling a local method is the same as invoking any other kind of method, by just calling like a function. Rash automatically checks if the method is in-scope.
 
+### Locked Local Methods
+A local method is considered "locked" if it's only accessible within the current directory, but it isn't available to its children. To lock a local method, you can specify the keyword parameter `locked` as truthy` in `Environment#local_def`.
+
 ### `.rashrc.local`
 In order to facilitate automation of local method management, Rash looks for and sources a file called `.rashrc.local` when it enters a directory. This is just a Rash file, just like the global `.rashrc`, and you can use it for whatever you like. Its intention though is for the management of local methods. The file is loaded in the directory it's located in, so you can create local methods for the directory you're entering.
