@@ -32,7 +32,7 @@ To access a local variable, call `local_var`, but pass in the variable's name. N
 
 On top of `local_var` returning `nil` if the variable doesn't exist in the current scope, you can call `Environment#local_var?` to check if the variable exists in the current scope. This is generally preferable to the former method, as the intention is clearer.
 
-To get a list of the currently available local variables, you can call `Environment#local_vars`, which returns an array of symbols of the local variables visible to the current scope.
+To get a list of the currently available local variables, you can call `Environment#local_vars`, which returns an array of symbols containing the names of the local variables visible to the current scope.
 
 ### Locking
 Something that's been mentioned a few times, but not explained, is the concept of "locking". A locked local name is one that's restricted to the current scope, and isn't inherited by any nested scopes. That is, if you define a locked name and then enter a subdirectory, that name won't be available to that directory. If a method or variable is only used, or can only be reasonably used in the directory where it's defined, then that name is a good candidate for being locked.
