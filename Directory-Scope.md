@@ -30,7 +30,7 @@ Local variables in Rash are very similar to local variables in programming: they
 
 To access a local variable, call `local_var`, but pass in the variable's name. Note that, due to a limitation of implementation, a local variable can't legitimately have a value of `nil`. If you try to give it the value `nil`, you'll simply retrieve the current value. If a call to `local_var` does return `nil`, that means the variable is not visible to the current scope. Note that unlike local methods, this is the only way to access local variables. If you need the value, but don't want it to repeat the code often, you can store the result of `local_var` in a Ruby variable and use that directly. You can think of `local_var` as something like a database query in that regard.
 
-On top of `local_var` returning `nil` if the variable doesn't exists, you can call `Environment#local_var?` to check if the variable exists. This is generally preferable to the former method, as the intention is clearer.
+On top of `local_var` returning `nil` if the variable doesn't exist in the current scope, you can call `Environment#local_var?` to check if the variable exists in the current scope. This is generally preferable to the former method, as the intention is clearer.
 
 To get a list of the currently available local variables, you can call `Environment#local_vars`, which returns an array of symbols of the local variables visible to the current scope.
 
