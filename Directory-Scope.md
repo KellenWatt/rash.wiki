@@ -37,7 +37,12 @@ To get a list of the currently available local variables, you can call `Environm
 ### Locking
 Something that's been mentioned a few times, but not explained, is the concept of "locking". A locked local name is one that's restricted to the current scope, and isn't inherited by any nested scopes. That is, if you define a locked name and then enter a subdirectory, that name won't be available to that directory. If a method or variable is only used, or can only be reasonably used in the directory where it's defined, then that name is a good candidate for being locked.
 
-You can lock a name by passing the keyword argument `locked` to that name's creation method (`local_var` or `local_def`), and giving it a truthy value.
+You can lock a name by passing the keyword argument `locked` to that name's creation method (`local_var` or `local_def`), and giving it a truthy value, like so:
+```ruby
+$env.local_def(:say, locked: true) do |*name|
+  puts name.join(" ")
+end
+```
 
 Note that once a name is locked, it can't be unlocked. This may change in the future if there's reasonable need.
 
