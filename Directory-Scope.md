@@ -1,7 +1,7 @@
 When working with a filesystem interactively, you can view the nested structure of directories as scoped, similar to programming languages. With that view, you can treat them almost exactly the same, including defining local methods and variables that aren't accessible outside of their scope.
 
 ## What is Directory Scope?
-Directory Scope is the idea that any given directory can have methods and values associated with it that are only available when a shell/program is running inside of that directory including its children. This is somewhat similar to the idea of a class in Object-Oriented design, with methods and instance variables.
+Directory Scope is the idea that any given directory can have methods and values associated with it that are only available when a shell/program is running inside of that directory, including its children. This is somewhat similar to the idea of a class in Object-Oriented design, with methods and instance variables.
 
 This can be useful for securely writing code that should only be executed with the context of a given location in the filesystem. Examples of this are a project skeleton generator for a specific language in a specific location; a web api script that only interacts with a specific endpoint; or a build script specific to the project (though this can be done more effectively with other tools. Most often it can be used to simplify repetitive commands to a single name that might not have enough context to be understandable anywhere else. For example, `get` is a worthless name in global scope or anything that can be accessed from global scope. However, with the context of the local scope, it can be unambiguously used for accessing a specific web api. 
 
