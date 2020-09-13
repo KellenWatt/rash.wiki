@@ -21,7 +21,7 @@ To check the availability of a local method, you can call `Environment#local_met
 
 To see the currently available local methods, you can call `Environment#local_methods`, which returns an array of symbols containing the names of all local methods visible to the current scope.
 
-To delete a method that was defined in the current scope, you can call `Environment#local_undef` and give it the name of the method. This undefines the method in the current scope. Note that if the method is inherited from a parent scope, `local_undef` has no effect. This is generally unnecessary, as Rash handles scoping automatically. If you need to restrict a method to a single directory, use [locking](#Locking) instead.
+To delete a method that was defined in the current scope, you can call `Environment#local_undef` and give it the name of the method. This undefines the method in the current scope. Note that if the method is inherited from a parent scope, `local_undef` has no effect. Using this is generally unnecessary, as Rash handles scoping automatically. If you need to restrict a method to a single directory, use [locking](#Locking) instead.
 
 Calling a local method is as simple as writing the name like any other command, or, if the name is not a valid Ruby identifier, using the `cmd` command. You can passing it arguments just like any other command.
 
