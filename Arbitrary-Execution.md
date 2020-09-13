@@ -1,8 +1,8 @@
-Arbitrary execution refers to running system executables, like `ls` or `ruby`. This is "arbitrary" because Rash doesn't strictly need to know about the an executable prior to invoking iy by calling its name as a function.
+Arbitrary execution refers to running system executables, like `ls` or `ruby`. This is "arbitrary" because Rash doesn't strictly need to know about the an executable prior to invoking it.
 
-When you want to run an executable that is in `$PATH`, and that executable's name is composed of Ruby-valid identifier characters, you can call the executable like you would any other non-scoped function. The arguments that you would normally provide to the command are taken as arguments to that function. Your arguments can be anything that responds to `to_s`, though if it requires formatting or globbing, you must do this yourself. As a special exception, you can pass an array as an argument, and it will be flattened, somewhat similar to Bash globbing. Note that arrays will only be flattened by one level, so if you have nested arrays, the nested arrays will not be flattened.
+When you want to run an executable that is in `$PATH`, and that executable's name is composed of Ruby-valid identifier characters, you can call the executable like you would any other non-scoped function. The arguments that you would normally provide to the command are taken as arguments to that function. Your arguments can be anything that responds to `to_s`, though if it requires formatting, escaping, or globbing, you must do this yourself. As a special exception, you can pass an array as an argument, and it will be flattened, somewhat similar to Bash globbing. Note that arrays will only be flattened by one level, so if you have nested arrays, the inner arrays will not be flattened.
 
-Note that `cd` and `which` are implemented as Ruby functions, and thus aren't affected by this.
+Note that `cd`, `pushd`, `popd` and `which` are implemented as Ruby functions, and thus aren't affected by this.
 
 #### Examples:
 ```Ruby
