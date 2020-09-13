@@ -23,7 +23,7 @@ To see the currently available local methods, you can call `Environment#local_me
 
 To delete a method that was defined in the current scope, you can call `Environment#local_undef` and give it the name of the method. This undefines the method in the current scope. Note that if the method is inherited from a parent scope, `local_undef` has no effect. Using this is generally unnecessary, as Rash handles scoping automatically. If you need to restrict a method to a single directory, use [locking](#Locking) instead.
 
-Calling a local method is as simple as writing the name like any other command, or, if the name is not a valid Ruby identifier, using the `cmd` command. You can passing it arguments just like any other command.
+Calling a local method is as simple as writing the name like any other command, or, if the name is not a valid Ruby identifier, using the `cmd` command. You can pass it arguments just like any other command.
 
 ### Local Variables
 Local variables in Rash are very similar to local variables in programming: they're only available within the current scope or lower, and they can be affected within every scope they're visible in. The exception is [locked local variables](#Locking). A local variable is defined by calling `Environment#local_var` and passing it a name and a value. The variable is given the name and assigned the value, and the value is returned. This is also how you reassign local variables. If you modify a variable that was declared in a parent scope, that variable will be modified, and a new variable will not be created in the current scope. As such, name shadowing is not possible; this is intentional.
