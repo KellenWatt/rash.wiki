@@ -15,7 +15,7 @@ $env.make_alias :ll, "ls -l"
 ll # will be expanded to ls --color=auto -l
 ```
 
-Of note is that `cd` and `which` cannot be aliased, as they are built-in functions. If you want to alias them, you need to define a method, local or global, that calls them. Likewise, an alias that has either of those names won't be resolved as expected because of name resolution precedence.
+Of note is that `cd`, `pushd`, `popd`, and `which` cannot be aliased, as they are built-in functions. If you want to alias them, you need to define a method, local or global, that calls them. Likewise, an alias that has either of those names won't be resolved as expected because of name resolution precedence.
 
 #### Clearing an Alias
 You can clear an alias by calling `Environment#clear_alias`, giving it the alias name.
