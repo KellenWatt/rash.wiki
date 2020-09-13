@@ -31,5 +31,5 @@ For executables that aren't located in `$PATH`, there is the `run` method. By pa
 ### Superuser Blocks
 Sometimes, you want to execute multiple statements as a privileged user (i.e. use `sudo` for multiple commands). Instead of writing `sudo` multiple times, you can instead use the `as_superuser` function, which, when given a block, prepends `sudo` to all commands run inside that block. Since it just prepends `sudo`, no abnormal permissions are granted, and it behaves as such. If one command fails or permission is denied, the next command is run, however correct.
 
-Currently, this feature is hacky at best, so relying on specific behaviour from it is unreliable at best.
+Currently, this feature is implemented in a very hacky manner, so relying on specific behaviour from it is unreliable at best. Also, it goes without saying that one shouldn't escalate permissions any more than absolutely necessary, so this feature should be used sparingly.
 
