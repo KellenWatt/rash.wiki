@@ -29,7 +29,7 @@ Calling a local method is as simple as writing the name like any other command, 
 In many cases, Ruby's implicit return is sufficient for returning a value from a local method. However, if you absolutely need use `return` for some kind of flow control, you *must* use a `lambda` that you pass in. This behaviour is illustrated like so:
 ```ruby
 # Defines :hello, but throws a LocalJumpError every time it's called
-$env.local_def(:hello) {|name| return "Hell, #{name}!"}
+$env.local_def(:hello) {|name| return "Hello, #{name}!"}
 
 # This works as expected
 $env.local_def(:hello, &lambda {|name| return "Hello, #{name}!"})
