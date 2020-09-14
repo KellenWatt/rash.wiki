@@ -36,6 +36,8 @@ $env.local_def(:hello, &lambda {|name| return "Hello, #{name}!"})
 ```
 This requirement is due to semantic differences between default Procs and lambdas; the foremost being that using `return` in a Proc throws a LocalJumpError if called outside its original method, whereas lambdas work as expected. Rash stores local methods as Procs internally, and there's no way to reasonably convert them to lambdas.
 
+Calling `break` instead of `return` allows expected behaviour without explicitly specifying a lambda. Passing a value to `break` in a block has the same effect as `return` in a normal method.
+
 ### Local Variables
 Local variables in Rash are very similar to local variables in programming: they're only available within the current scope or lower, and they can be affected within every scope they're visible in. The exception is [locked local variables](#Locking). A local variable is defined by calling `Environment#local_var` and passing it a name and a value. The variable is given the name and assigned the value, and the value is returned. This is also how you reassign local variables. If you modify a variable that was declared in a parent scope, that variable will be modified, and a new variable will not be created in the current scope. As such, name shadowing is not possible; this is intentional.
 
